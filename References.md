@@ -27,3 +27,4 @@ The [metame](https://github.com/a0rtega/metame) metamorphic code engine has been
 
 * [MITRE ATLAS — metame (AML.S0001)](https://atlas.mitre.org/software/AML.S0001)
 * [MITRE ATLAS — Case Study AML.CS0002](https://atlas.mitre.org/studies/AML.CS0002)
+* Harriet Farlow mentions metame in Chapter 5, “Defenses, Controls, and Mitigations,” of [*Practical AI Security*](https://nostarch.com/practical-ai-security).
